@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+@theme{
+
+  /* Couleur principal */
+
+  --color-main: #efed12;
+  --color-main-50: #ffffac;
+  --color-main-100: #ffff91;
+  --color-main-200: #ffff76;
+  --color-main-300: #ffff5b;
+  --color-main-400: #ffff3c;
+  --color-main-500: #efed12;
+  --color-main-600: #d3d400;
+  --color-main-700: #b8bb00;
+  --color-main-800: #9ea300;
+  --color-main-900: #838b00;
+}
+
+@layer components{
+  .text-paragraphe{
+    font-size: 17px;
+    line-height: normal;
+    font-weight: normal;
+  }
+}
